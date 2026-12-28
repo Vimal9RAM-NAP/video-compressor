@@ -1,4 +1,6 @@
-# hydraVID – Video Compressor
+<div align="center">
+  <img src="assets/logo-banner7.png" alt="hydraVID — Repair, Compress, Convert" width="100%">
+</div>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -7,8 +9,9 @@
 ![Browser Based](https://img.shields.io/badge/Browser--Based-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 ![Responsive UI](https://img.shields.io/badge/Responsive_UI-10B981?style=flat-square)
 
-*hydraVID is a browser-based video compression interface prototype designed around a clean, responsive workflow. It provides video uploading, playback preview, configurable compression options and file-size statistics through a modern dark interface.
-The project explores the structure and user experience of a video compression tool using HTML, CSS and JavaScript.*
+*hydraVID is a browser-based video compression interface prototype designed around a clean, responsive workflow. It provides video uploading, playback preview, configurable compression options and file-size statistics through a modern dark interface.*
+
+*The project explores the structure and user experience of a video compression tool using HTML, CSS and JavaScript.*
 
 ## Features
 
@@ -60,7 +63,7 @@ The interface includes:
 
 3. Open `index.html` in a modern browser.
 
-No backend server or installation process is required.
+*No backend server or installation process is required.*
 
 ## Project Structure
 
